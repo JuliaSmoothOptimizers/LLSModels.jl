@@ -1,5 +1,6 @@
 #stdlib
 using LinearAlgebra, SparseArrays, Test
+using CUDA
 #jso
 using LinearOperators, NLPModels, Krylov, LLSModels, NLPModelsTest, NLPModelsModifiers
 
